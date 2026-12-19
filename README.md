@@ -2,9 +2,9 @@
 
 **AI Engineer | Agentic AI & Multi-Agent Systems | RAG, LLMs, Generative AI & AI Engineering | Python**
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayoubkochtbene@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayoub-kochtben-638812384)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ayoub-kochtbene.vercel.app)
+**Email:** [ayoubkochtbene@gmail.com](mailto:ayoubkochtbene@gmail.com)\
+**LinkedIn:** [Ayoub Kochtben](https://www.linkedin.com/in/ayoub-kochtben-638812384)\
+**Portfolio:** [Ayoub Kochtben](https://ayoub-kochtbene.vercel.app)
 
 ## About me
 
