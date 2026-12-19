@@ -1,68 +1,31 @@
-<h1 align="center">Hi, I'm Ayoub Kochtben 👋</h1>
+# Hi, I'm Ayoub Kochtben 👋
 
-<p align="center">
-  <b>Software Engineering Student @ ISIMS</b> · Cybersecurity Enthusiast · Web Security & Bug Bounty · AI & RAG Projects
-</p>
+**AI Engineer | Agentic AI & Multi-Agent Systems | RAG, LLMs, Generative AI & AI Engineering | Python**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ayoub-kochtben-638812384"><img src="https://img.shields.io/badge/LinkedIn-Ayoub%20Kochtben-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Location-Tunis%2C%20Tunisia-555?style=for-the-badge" alt="Tunis, Tunisia">
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayoub-kochtben-638812384)
+![Location](https://img.shields.io/badge/Location-Tunisia-555?style=for-the-badge)
 
----
-
-## About me
-
-- 🎓 Software Engineering student at **ISIMS** (Tunisia)
-- 🛡️ Passionate about **web security**: XSS, SQL injection, IDOR, bug bounty — always on authorized targets
-- 🤖 Building **AI & RAG applications**: document Q&A, LLM agents, hybrid search with pgvector
-- 🧑‍🏫 **Trainer** in the Software & AI department of the Intelligent Systems Club (ISC) — workshops on Git & GitHub and building chatbots in Python
-- 🌍 Also building real websites for local businesses
+I build AI-powered applications: RAG pipelines, autonomous agents and multi-agent systems.
+Software Engineering student at ISIMS · Freelance AI Engineer.
 
 ## Featured projects
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [**VulnHunter AI**](https://github.com/ayoub-kochtben/VulHunter-AI) | AI-assisted web vulnerability investigation agent for authorized testing (XSS, SQLi, IDOR). Scope manager, RAG knowledge base, ML classifier and local LLM produce evidence-based reports. | Python · LLM · RAG · ML |
-| [**MultiDoc AI**](https://github.com/ayoub-kochtben/MultiDoc-AI) | RAG chatbot that answers questions from PDFs, Word, Excel, PowerPoint, emails and images, with exact source citations. Hybrid search, reranking, real SQL for calculations, prompt-injection detection. 100+ automated tests. | FastAPI · Next.js · PostgreSQL · pgvector · Ollama · BGE-M3 · Qwen2.5 |
-| [**Study Timer**](https://github.com/ayoub-kochtben/study-timer) | Smart study stopwatch that uses your webcam and computer vision to count only your effective work time: it pauses when you leave your desk or pick up your phone. 100% local and private. | Python · MediaPipe · YOLOv8n · OpenCV · SQLite |
-| [**VisionInspect**](https://github.com/ayoub-kochtben/VisionInspect) | Road inspection from a photo or drone video: 5 LangGraph agents detect cracks and potholes, rate their severity, retrieve cited maintenance actions and generate an annotated HTML/PDF report. | Python · FastAPI · LangGraph · YOLOv8 · Ollama · Qwen2.5-VL · ChromaDB |
+| Project | What it does | Stack |
+|---|---|---|
+| [VulnHunter AI](https://github.com/ayoub-kochtben/VulHunter-AI) | AI agent for authorized web vulnerability investigation (XSS, SQLi, IDOR) with evidence-based reports | Python · RAG · LLM |
+| [MultiDoc AI](https://github.com/ayoub-kochtben/MultiDoc-AI) | RAG chatbot over PDFs, Office files and emails, with exact source citations | FastAPI · pgvector · Ollama |
+| [VisionInspect](https://github.com/ayoub-kochtben/VisionInspect) | 5 LangGraph agents that inspect roads from photos and drone video | LangGraph · YOLOv8 · Qwen2.5-VL |
+| [Study Timer](https://github.com/ayoub-kochtben/study-timer) | Computer-vision stopwatch that counts only real study time, 100% local | MediaPipe · YOLOv8n · OpenCV |
 
 ## Tech stack
 
-**Languages**
-<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
-
-**Backend & Frontend**
-<br>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular">
-<img src="https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white" alt="Astro">
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-<img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron">
-
-**AI & Data**
-<br>
-<img src="https://img.shields.io/badge/RAG-6E40C9?style=flat-square" alt="RAG">
-<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama">
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square" alt="pgvector">
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
-
-**Tools & Security**
-<br>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
-<img src="https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white" alt="OWASP">
-
-## Let's connect
-
-Always happy to talk about web security, AI and RAG projects.
-Reach me on [LinkedIn](https://www.linkedin.com/in/ayoub-kochtben-638812384).
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-6E40C9?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
