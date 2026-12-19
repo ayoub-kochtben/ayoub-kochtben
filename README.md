@@ -25,10 +25,8 @@
 | --- | --- | --- |
 | [**VulnHunter AI**](https://github.com/ayoub-kochtben/VulHunter-AI) | AI-assisted web vulnerability investigation agent for authorized testing (XSS, SQLi, IDOR). Scope manager, RAG knowledge base, ML classifier and local LLM produce evidence-based reports. | Python · LLM · RAG · ML |
 | [**MultiDoc AI**](https://github.com/ayoub-kochtben/MultiDoc-AI) | RAG chatbot that answers questions from PDFs, Word, Excel, PowerPoint, emails and images, with exact source citations. Hybrid search, reranking, real SQL for calculations, prompt-injection detection. 100+ automated tests. | FastAPI · Next.js · PostgreSQL · pgvector · Ollama · BGE-M3 · Qwen2.5 |
-| [**mini-browser**](https://github.com/ayoub-kochtben/mini-browser) | Desktop browser with an intercepting proxy (MITM), disk cache and request repeater. | Electron · JavaScript |
-| [**Agri-Buyers AI**](https://github.com/ayoub-kochtben/agri-buyers-ai) | AI platform to find buyers (importers, wholesalers, distributors) of agri-food products worldwide — in progress. | FastAPI · PostgreSQL · pgvector · Docker |
-| [**Doch Coiff**](https://github.com/ayoub-kochtben/doch-coiff) | Website and online booking for a barber shop: client accounts, admin dashboard, push & WhatsApp notifications. | Astro · Tailwind · Express · Redis · Vercel |
-| [**Oliven Wood**](https://github.com/ayoub-kochtben/OlivenWood) | Showcase website for olive-wood creations, WhatsApp ordering and an AI chatbot. | Angular · FastAPI · RAG |
+| [**Study Timer**](https://github.com/ayoub-kochtben/study-timer) | Smart study stopwatch that uses your webcam and computer vision to count only your effective work time: it pauses when you leave your desk or pick up your phone. 100% local and private. | Python · MediaPipe · YOLOv8n · OpenCV · SQLite |
+| [**VisionInspect**](https://github.com/ayoub-kochtben/VisionInspect) | Road inspection from a photo or drone video: 5 LangGraph agents detect cracks and potholes, rate their severity, retrieve cited maintenance actions and generate an annotated HTML/PDF report. | Python · FastAPI · LangGraph · YOLOv8 · Ollama · Qwen2.5-VL · ChromaDB |
 
 ## Tech stack
 
