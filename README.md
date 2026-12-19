@@ -2,20 +2,28 @@
 
 **AI Engineer | Agentic AI & Multi-Agent Systems | RAG, LLMs, Generative AI & AI Engineering | Python**
 
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayoubkochtbene@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayoub-kochtben-638812384)
-![Location](https://img.shields.io/badge/Location-Tunisia-555?style=for-the-badge)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ayoub-kochtbene.vercel.app)
 
-I build AI-powered applications: RAG pipelines, autonomous agents and multi-agent systems.
-Software Engineering student at ISIMS · Freelance AI Engineer.
+## About me
 
-## Featured projects
+I am passionate about Artificial Intelligence, specializing in Agentic AI, Generative AI, and the development of intelligent software systems.
 
-| Project | What it does | Stack |
-|---|---|---|
-| [VulnHunter AI](https://github.com/ayoub-kochtben/VulHunter-AI) | AI agent for authorized web vulnerability investigation (XSS, SQLi, IDOR) with evidence-based reports | Python · RAG · LLM |
-| [MultiDoc AI](https://github.com/ayoub-kochtben/MultiDoc-AI) | RAG chatbot over PDFs, Office files and emails, with exact source citations | FastAPI · pgvector · Ollama |
-| [VisionInspect](https://github.com/ayoub-kochtben/VisionInspect) | 5 LangGraph agents that inspect roads from photos and drone video | LangGraph · YOLOv8 · Qwen2.5-VL |
-| [Study Timer](https://github.com/ayoub-kochtben/study-timer) | Computer-vision stopwatch that counts only real study time, 100% local | MediaPipe · YOLOv8n · OpenCV |
+My focus is on designing and building AI-powered applications, from Retrieval-Augmented Generation (RAG) pipelines and autonomous AI agents to multi-agent architectures and intelligent automation systems.
+
+My technical interests and experience include:
+
+- Agentic AI & Multi-Agent Systems
+- LLM Integration & Generative AI
+- RAG Pipelines & Semantic Search
+- AI Engineering & Backend Development
+- Computer Vision & Deep Learning
+- Python, FastAPI, LangGraph, and modern AI frameworks
+
+I enjoy transforming complex AI concepts into practical, reliable, and scalable applications, with a strong interest in AI architecture, performance optimization, and real-world problem solving.
+
+Currently pursuing Software Engineering at ISIMS, while continuously exploring and developing new technologies in Artificial Intelligence. Passionate about building the next generation of intelligent systems.
 
 ## Tech stack
 
